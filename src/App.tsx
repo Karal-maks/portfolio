@@ -150,10 +150,10 @@ export function App() {
                   initial={{ opacity: 0, y: 24 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
-                  className="font-display text-4xl leading-[1.06] font-bold tracking-tight text-white sm:text-6xl lg:text-7xl"
+                  className="font-display text-4xl leading-[1.08] font-bold tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl"
                 >
                   Hi, I&apos;m{' '}
-                  <span className="text-gradient-animated block sm:inline">
+                  <span className="text-gradient-animated block whitespace-nowrap">
                     {PROFILE.name}
                   </span>
                 </motion.h1>

@@ -55,7 +55,7 @@ export function BootLoader() {
               Initializing Portfolio
             </div>
 
-            <div className="font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
+            <div className="font-display text-3xl font-bold tracking-tight whitespace-nowrap text-white sm:text-5xl">
               KARAL <span className="text-gradient-animated">MAKS T</span>
             </div>
 
