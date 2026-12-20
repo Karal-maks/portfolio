@@ -672,7 +672,7 @@ export function App() {
                   className="flex items-center justify-center gap-2 rounded-2xl border border-white/10 bg-black/30 px-4 py-3 font-mono text-xs text-slate-200 transition hover:border-purple-400/40 hover:text-white"
                 >
                   <LinkedinIcon className="h-3.5 w-3.5 text-purple-400" />
-                  in/KARALMAKS
+                  in/karal-maks-9a8390259
                   <ExternalLink className="h-3 w-3 opacity-60" />
                 </a>
               </div>

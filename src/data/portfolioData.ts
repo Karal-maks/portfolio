@@ -42,7 +42,7 @@ export const PROFILE = {
   email: 'karalmaks24@gmail.com',
   phone: '+91 63821 88138',
   github: 'https://github.com/Karal-maks',
-  linkedin: 'https://www.linkedin.com/in/KARALMAKS',
+  linkedin: 'https://www.linkedin.com/in/karal-maks-9a8390259/',
   avatarUrl: 'https://avatars.githubusercontent.com/u/184477006?v=4',
   summary:
     'Electronics and Communication Engineering graduate (2026) building full-stack intelligent systems—from raw sensor waveforms and SQL feature stores to leakage-free ML pipelines, zero-dependency C99 TinyML inference, privacy-preserving federated learning, and real-time 3D digital twins.',
